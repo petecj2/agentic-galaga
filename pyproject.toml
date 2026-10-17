@@ -1,0 +1,26 @@
+[project]
+name = "agentic-galaga"
+version = "0.1.0"
+description = "An agent that plays Namco Galaga on a local MAME install"
+readme = "README.md"
+authors = [
+    { name = "Pete Johnson", email = "374976+petecj2@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+
+# Deliberately empty, as in the sibling projects: a failing handshake must be
+# unambiguously a bridge problem, not an install problem.
+dependencies = []
+
+[project.scripts]
+galaga-agent = "agentic_galaga.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
