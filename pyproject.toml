@@ -1,10 +1,10 @@
 [project]
 name = "agentic-galaga"
 version = "0.1.0"
-description = "An agent that plays Namco Galaga on a local MAME install"
+description = "An agent that plays Namco Galaga in MAME and beats the cabinet's 20,000 high score"
 readme = "README.md"
 authors = [
-    { name = "Pete Johnson", email = "374976+petecj2@users.noreply.github.com" }
+    { name = "Pete Johnson" }
 ]
 requires-python = ">=3.13"
 

@@ -77,5 +77,18 @@ seed.
 - [AGENT-LADDER.md](AGENT-LADDER.md): each agent, what it established, and the measured results.
 - [spike/RESULTS.md](spike/RESULTS.md): the first emulator spike and the RAM map's verification.
 
-A companion to [agentic-pac-man](../agentic-pac-man) and
-[agentic-activision-enduro](../agentic-activision-enduro), whose harness this reuses.
+A companion to [agentic-pac-man](https://github.com/petecj2/agentic-pac-man) and
+[agentic-activision-enduro](https://github.com/petecj2/agentic-activision-enduro), whose
+harness this reuses.
+
+## Part of the Agentic Arcade white paper
+
+This is the paper's short corroboration of the Enduro result: *Research code where it's
+fast. Models where it's uncertain. Memory where it's repeatable.* The paper's three main
+projects are [agentic-pac-man](https://github.com/petecj2/agentic-pac-man),
+[agentic-activision-enduro](https://github.com/petecj2/agentic-activision-enduro) and
+[agentic-intellivision-utopia](https://github.com/petecj2/agentic-intellivision-utopia).
+
+## Licence
+
+MIT. See [LICENSE](LICENSE). The game itself is not included.
